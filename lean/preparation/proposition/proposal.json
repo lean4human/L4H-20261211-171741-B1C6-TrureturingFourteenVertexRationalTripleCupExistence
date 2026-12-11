@@ -1,0 +1,93 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Does there exist a finite abstract simplicial complex \\(K\\) with exactly fourteen vertices and classes \\(a,b,c\\in H^1(K;\\mathbb{Q})\\) such that \\(a\\smile b\\smile c\\ne 0\\) in \\(H^3(K;\\mathbb{Q})\\)?",
+      "id": "original-existence-question",
+      "lean_fragment": "def wishpool_target_prop : Prop :=",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Use ordinary simplicial cohomology with rational coefficients. The dimension and homeomorphism type of \\(K\\) are unrestricted. Equivalently, some rational simplicial \\(3\\)-cycle has nonzero pairing with the triple product. The Lean target labels all fourteen vertices by \\(\\mathrm{Fin}\\,14\\).",
+      "id": "complex-and-fourteen-labels",
+      "lean_fragment": "def RationalTripleCupFourteenVertex.IsComplex (K : RationalTripleCupFourteenVertex.Complex) : Prop :=",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "It uses three degree-one cocycles whose Alexander–Whitney product is outside the image of the degree-two coboundary.",
+      "id": "cocycles-and-aw-product",
+      "lean_fragment": "def RationalTripleCupFourteenVertex.IsOneCocycle (K : RationalTripleCupFourteenVertex.Complex) (f : RationalTripleCupFourteenVertex.Cochain) : Prop :=",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Equivalently, some rational simplicial \\(3\\)-cycle has nonzero pairing with the triple product.",
+      "id": "nonboundary-conclusion",
+      "lean_fragment": "def RationalTripleCupFourteenVertex.HasNonzeroTripleCup (K : RationalTripleCupFourteenVertex.Complex) : Prop :=",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-15674dbc4be77221bfb755f44713733c1ad9ab13",
+  "reading": {
+    "en": {
+      "contribution": "The frozen target expresses the question using a finite downward-closed face family, rational cochains, cocycle equations, and an Alexander–Whitney product that is not a coboundary.",
+      "credit": "The original open endpoint is attributed to the Trureturing contributors in Requests issue 1120, while the later universal lower-bound argument is recorded as their prior solution and written proof.",
+      "motivation": "The registered question asks whether a finite simplicial complex on exactly fourteen vertices can carry a nonzero product of three rational degree-one cohomology classes.",
+      "statement": "Does there exist a finite abstract simplicial complex \\(K\\) with exactly fourteen vertices and classes \\(a,b,c\\in H^1(K;\\mathbb{Q})\\) such that \\(a\\smile b\\smile c\\ne 0\\) in \\(H^3(K;\\mathbb{Q})\\)?",
+      "title": "Existence of a fourteen-vertex simplicial complex with a nonzero rational triple cup product"
+    },
+    "zh": {
+      "contribution": "冻结目标用有限的向下闭面族、有理系数上链、闭链方程以及不属于上边界的 Alexander–Whitney 乘积表达该问题。",
+      "credit": "原始开放端点归于 Trureturing 贡献者在 Requests 第 1120 号中的提问，后续普遍下界论证已作为其先前解答和书面证明登记。",
+      "motivation": "登记问题询问恰有十四个顶点的有限单纯复形能否承载三个有理一次上同调类的非零三重乘积。",
+      "statement": "是否存在一个恰有十四个顶点的有限抽象单纯复形 \\(K\\) 和三个上同调类 \\(a,b,c\\in H^1(K;\\mathbb{Q})\\)，使得 \\(a\\smile b\\smile c\\) 在 \\(H^3(K;\\mathbb{Q})\\) 中非零？",
+      "title": "具有非零有理三重杯积的十四顶点有限单纯复形是否存在"
+    }
+  },
+  "repository": "lean4human/L4H-20261211-171741-B1C6-TrureturingFourteenVertexRationalTripleCupExistence",
+  "review_scope": {
+    "boundary_cases": "IsComplex includes the empty face and every singleton, while arbitrary higher-dimensional faces are allowed, so the exact fourteen-label and unrestricted-dimension boundary conditions are retained.",
+    "correspondence": {
+      "conclusion": "The target requires that the Alexander–Whitney triple product is not the coboundary of any rational two-cochain on the represented three-simplices.",
+      "correspondence": "The existential target therefore states the same fourteen-vertex detector question after choosing labels, orientations, cocycle representatives, and the standard cochain test for a nonzero class.",
+      "definitions": "The target models complexes as finite downward-closed families of faces over Fin 14 and models oriented simplices by strictly increasing vertex lists.",
+      "hypotheses": "The target quantifies three rational cochains that are cocycles on every represented two-simplex and uses the alternating coboundary formula.",
+      "reviewer": "site-review-V2dh7wOzEkJxPa51-_XV-1qLHL7eNe9z3sNYui3q1vo",
+      "scope": "The dimension and homeomorphism type remain unrestricted, and the target permits every finite complex on the fourteen labeled vertices, as required by the source.",
+      "source_statement": "The source asks for existence of a finite abstract simplicial complex with exactly fourteen vertices and a nonzero triple product of rational degree-one classes."
+    },
+    "dependencies": "The source and later proof references distinguish this detector endpoint from the related full torus cohomology-ring problem, and the frozen Lean definitions implement the detector scope directly.",
+    "domains": "All quantified objects are finite simplicial faces on Fin 14 or rational-valued cochains on finite vertex lists, matching ordinary rational simplicial cohomology.",
+    "nonvacuity": "The three cochains must satisfy cocycle equations on every represented triangle, and the final existential condition requires a genuine failure of being a coboundary on represented tetrahedra.",
+    "preparer": "site-publication-15674dbc4be77221bfb755f44713733c1ad9ab13",
+    "reviewer": "site-review-V2dh7wOzEkJxPa51-_XV-1qLHL7eNe9z3sNYui3q1vo",
+    "source_sha256": "d24cc75beabfd8bd8802af96f5714b248440997ea5c03db2b9beda2d9af037f8",
+    "target_digest": "1fc44b3c255567db87cf739519ed0a3c5fa0fae974a82eb60d3e1c567c3ec7c9"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Trureturing contributors"
+    ],
+    "locator": "Trureturing Requests #1120, issue comment 7625404806, open-scope paragraph on the fourteen-vertex rational triple detector",
+    "path": "README.md",
+    "prior_credit": "Trureturing contributors stated the open endpoint and later gave a computer-assisted proof of the universal fifteen-vertex bound. Lee, Lim, and Nevo posed the related full-ring conjecture and proved the lower bound for triangulations of the three-torus. The fifteen-vertex triangulation attaining equality is due to Kühnel and Lassmann.",
+    "revision": "15674dbc4be77221bfb755f44713733c1ad9ab13",
+    "sha256": "d24cc75beabfd8bd8802af96f5714b248440997ea5c03db2b9beda2d9af037f8"
+  },
+  "source_digest": "d24cc75beabfd8bd8802af96f5714b248440997ea5c03db2b9beda2d9af037f8",
+  "sources": {
+    "README.md": {
+      "sha256": "d24cc75beabfd8bd8802af96f5714b248440997ea5c03db2b9beda2d9af037f8"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\nabbrev RationalTripleCupFourteenVertex.Complex := Finset (Finset (Fin 14))\nabbrev RationalTripleCupFourteenVertex.Cochain := List (Fin 14) → ℚ\n\n/-- A downward closed family of faces with every vertex present. -/\ndef RationalTripleCupFourteenVertex.IsComplex (K : RationalTripleCupFourteenVertex.Complex) : Prop :=\n  ∅ ∈ K ∧\n  (∀ v : Fin 14, {v} ∈ K) ∧\n  (∀ s ∈ K, ∀ t : Finset (Fin 14), t ⊆ s → t ∈ K)\n\n/-- Increasing vertex lists represent the chosen orientations of the simplices. -/\ndef RationalTripleCupFourteenVertex.IsSimplex (K : RationalTripleCupFourteenVertex.Complex) (d : ℕ) (vertices : List (Fin 14)) : Prop :=\n  vertices.length = d + 1 ∧\n  vertices.Pairwise (fun v w => v < w) ∧\n  vertices.toFinset ∈ K\n\ndef RationalTripleCupFourteenVertex.coboundary (f : RationalTripleCupFourteenVertex.Cochain) (vertices : List (Fin 14)) : ℚ :=\n  (Finset.range vertices.length).sum (fun i =>\n    (-1 : ℚ) ^ i * f (vertices.eraseIdx i))\n\ndef RationalTripleCupFourteenVertex.IsOneCocycle (K : RationalTripleCupFourteenVertex.Complex) (f : RationalTripleCupFourteenVertex.Cochain) : Prop :=\n  ∀ vertices, RationalTripleCupFourteenVertex.IsSimplex K 2 vertices → RationalTripleCupFourteenVertex.coboundary f vertices = 0\n\n/-- Alexander–Whitney product of three degree-one cochains evaluated on a tetrahedron. -/\ndef RationalTripleCupFourteenVertex.tripleCup (a b c : RationalTripleCupFourteenVertex.Cochain) : RationalTripleCupFourteenVertex.Cochain\n  | [v₀, v₁, v₂, v₃] => a [v₀, v₁] * b [v₁, v₂] * c [v₂, v₃]\n  | _ => 0\n\ndef RationalTripleCupFourteenVertex.HasNonzeroTripleCup (K : RationalTripleCupFourteenVertex.Complex) : Prop :=\n  ∃ a b c : RationalTripleCupFourteenVertex.Cochain,\n    RationalTripleCupFourteenVertex.IsOneCocycle K a ∧ RationalTripleCupFourteenVertex.IsOneCocycle K b ∧ RationalTripleCupFourteenVertex.IsOneCocycle K c ∧\n    ¬ (∃ f : RationalTripleCupFourteenVertex.Cochain, ∀ vertices, RationalTripleCupFourteenVertex.IsSimplex K 3 vertices →\n      RationalTripleCupFourteenVertex.tripleCup a b c vertices = RationalTripleCupFourteenVertex.coboundary f vertices)\n\n\n/-- The existence question posed in Trureturing Requests issue 1120. -/\ndef wishpool_target_prop : Prop :=\n  ∃ K : RationalTripleCupFourteenVertex.Complex,\n    RationalTripleCupFourteenVertex.IsComplex K ∧\n    RationalTripleCupFourteenVertex.HasNonzeroTripleCup K\n",
+    "state": "preparing",
+    "target_digest": "1fc44b3c255567db87cf739519ed0a3c5fa0fae974a82eb60d3e1c567c3ec7c9"
+  },
+  "target_id": "proposition"
+}
