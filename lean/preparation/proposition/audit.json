@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The target fixes all labels in Fin 14 and does not impose a dimension or homeomorphism restriction, preserving the source's endpoint and unrestricted scope.",
+      "clause": "original-existence-question",
+      "conclusion": "The source's nonzero triple cup condition corresponds to the target's assertion that no rational two-cochain has the triple product as its coboundary on every represented tetrahedron.",
+      "definitions": "The target's wishpool proposition is an existential wrapper around IsComplex and HasNonzeroTripleCup, exactly the registered question's two mathematical components.",
+      "dependencies": "The original open question is sourced to Requests issue 1120 comment 7625404806, and the later fifteen-vertex result is recorded separately as a prior solution rather than changing the registered question.",
+      "hypotheses": "The source requires exactly fourteen vertices and rational degree-one classes, and the target supplies Fin 14 labels and rational cochains satisfying its cocycle predicate.",
+      "nonvacuity": "The target requires three actual cocycles and a universal failure of the coboundary equation, so the conclusion cannot be satisfied by an absent simplex or an unquantified product.",
+      "quantifiers": "The source asks an existential question over one finite complex and three degree-one classes, while the target existentially quantifies one K and three rational cochains.",
+      "scope_and_credit": "The target registration credits the Trureturing contributors for the original open endpoint, while the fixed later proof is correctly marked as prior-solution and written-proof evidence.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Singleton inclusion prevents unused labels, and downward closure handles all lower faces of any allowed higher face, including complexes of dimension below three.",
+      "clause": "complex-and-fourteen-labels",
+      "conclusion": "The complex predicate is an admissibility condition inside the same existential proposition and does not reverse or weaken the existence direction.",
+      "definitions": "IsComplex explicitly includes the empty face, every singleton, and downward closure under Finset inclusion, which is the abstract simplicial-complex definition used by the source.",
+      "dependencies": "The correspondence relies only on the frozen README assumptions and the frozen IsComplex definition, whose target digest is the audit coordinate.",
+      "hypotheses": "The assumptions retain rational coefficients and leave dimension and homeomorphism type unrestricted, with no additional manifold hypothesis inserted into the target.",
+      "nonvacuity": "The explicit empty-face and singleton clauses ensure the face family is a genuine complex on all fourteen labels before the cup-product condition is tested.",
+      "quantifiers": "Every vertex quantifier in IsComplex ranges over Fin 14, and the existential K is a finite Finset of finite faces, matching exactly fourteen labeled vertices.",
+      "scope_and_credit": "The source locator and target registration attribute this exact open endpoint to the Trureturing contributors, with no transfer to the related torus-ring authors.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Lists outside the prescribed increasing simplex shapes are irrelevant to the universal simplex tests, while all represented triangles and tetrahedra are covered.",
+      "clause": "cocycles-and-aw-product",
+      "conclusion": "The product is compared with every rational coboundary on dimension-three simplices, which is the cochain representative test for a nonzero third cohomology class.",
+      "definitions": "IsOneCocycle uses the alternating rational coboundary on increasing triangles, and tripleCup uses the Alexander–Whitney consecutive-edge product on increasing tetrahedra.",
+      "dependencies": "The definitions use only the standard alternating coboundary and Alexander–Whitney formula described in the frozen assumptions and target comments.",
+      "hypotheses": "The cochains have rational values and are constrained exactly where the corresponding simplices occur, with no closed-manifold or torus assumption added.",
+      "nonvacuity": "Each of the three cochains must pass its cocycle predicate before the non-coboundary condition is asserted, preventing vacuous use of arbitrary functions.",
+      "quantifiers": "The target universally tests every vertex list satisfying IsSimplex at dimension two, then existentially chooses three cochains as required by the source's three classes.",
+      "scope_and_credit": "This is a faithful formalization of the registered question's mathematical content, while the literature credit remains with the cited Trureturing source and later written proof.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "If no tetrahedron is present the condition is intentionally vacuous at the cochain level, as in the stated cohomological formulation, but the source asks for a nonzero product and the target preserves that formal scope.",
+      "clause": "nonboundary-conclusion",
+      "conclusion": "Failure to be a coboundary is exactly the target's representative-level form of a nonzero rational triple cup product in third cohomology.",
+      "definitions": "The target uses coboundary on rational list cochains and compares it pointwise with tripleCup only on increasing tetrahedral simplices in K.",
+      "dependencies": "The fixed fifteen-vertex proof addresses the universal negation of this same condition, but no unverified Lean proof is treated as a proof receipt here.",
+      "hypotheses": "The conclusion is conditional on the same three one-cocycle hypotheses and on K being the downward-closed fourteen-vertex complex chosen by the outer existential.",
+      "nonvacuity": "The source assumptions explicitly describe a nonzero pairing and the target requires three cocycles plus a failed coboundary equation, so the audited clause has substantive witnesses.",
+      "quantifiers": "The negated existential over f and universal quantifier over all dimension-three simplices express that no degree-two cochain cobounds the chosen triple product.",
+      "scope_and_credit": "The original question and the later refutation are separated by their reference roles, preserving attribution to the original proposers and the later proof authors.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "c104c7f82e39801685a8a309d7a946baf02d45b07689a3123d6970aeb4716c5b",
+  "repository": "lean4human/L4H-20261211-171741-B1C6-TrureturingFourteenVertexRationalTripleCupExistence",
+  "reviewer_operation": "site-review-V2dh7wOzEkJxPa51-_XV-1qLHL7eNe9z3sNYui3q1vo",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "I checked the complete frozen statement, source paragraph, assumptions, target registration, bilingual translations, and every substantive definition in Target.lean. The original source paragraph, the unrestricted-dimension assumptions, the fourteen-label condition, the cocycle requirements, and the non-coboundary conclusion are all accounted for by anchored clauses.",
+  "source_digest": "d24cc75beabfd8bd8802af96f5714b248440997ea5c03db2b9beda2d9af037f8",
+  "target_id": "proposition"
+}
