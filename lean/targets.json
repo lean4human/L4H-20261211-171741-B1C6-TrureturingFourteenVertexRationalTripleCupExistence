@@ -9,5 +9,33 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-171741-B1C6-TrureturingFourteenVertexRationalTripleCupExistence",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Does there exist a finite abstract simplicial complex \\(K\\) with exactly fourteen vertices and classes \\(a,b,c\\in H^1(K;\\mathbb{Q})\\) such that \\(a\\smile b\\smile c\\ne 0\\) in \\(H^3(K;\\mathbb{Q})\\)?",
+          "title": "Existence of a fourteen-vertex simplicial complex with a nonzero rational triple cup product",
+          "value": "Determine whether fourteen vertices can support any finite simplicial complex with a nonzero rational triple cup product of degree-one classes."
+        },
+        "zh": {
+          "statement": "是否存在一个恰有十四个顶点的有限抽象单纯复形 \\(K\\) 和三个上同调类 \\(a,b,c\\in H^1(K;\\mathbb{Q})\\)，使得 \\(a\\smile b\\smile c\\) 在 \\(H^3(K;\\mathbb{Q})\\) 中非零？",
+          "title": "具有非零有理三重杯积的十四顶点有限单纯复形是否存在",
+          "value": "判定十四个顶点是否能承载某个具有非零有理一次类三重杯积的有限单纯复形。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Trureturing contributors"
+        ],
+        "locator": "Trureturing Requests #1120, issue comment 7625404806, open-scope paragraph on the fourteen-vertex rational triple detector",
+        "path": "README.md",
+        "prior_credit": "Trureturing contributors stated the open endpoint and later gave a computer-assisted proof of the universal fifteen-vertex bound. Lee, Lim, and Nevo posed the related full-ring conjecture and proved the lower bound for triangulations of the three-torus. The fifteen-vertex triangulation attaining equality is due to Kühnel and Lassmann.",
+        "revision": "15674dbc4be77221bfb755f44713733c1ad9ab13",
+        "sha256": "d24cc75beabfd8bd8802af96f5714b248440997ea5c03db2b9beda2d9af037f8"
+      },
+      "state": "preparing",
+      "target_digest": "1fc44b3c255567db87cf739519ed0a3c5fa0fae974a82eb60d3e1c567c3ec7c9"
+    }
+  }
 }
