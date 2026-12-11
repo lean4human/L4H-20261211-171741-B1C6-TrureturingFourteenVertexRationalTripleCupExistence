@@ -1,3 +1,19 @@
+# Existence of a fourteen-vertex simplicial complex with a nonzero rational triple cup product
+
+## Original statement
+
+Does there exist a finite abstract simplicial complex \(K\) with exactly fourteen vertices and classes \(a,b,c\in H^1(K;\mathbb{Q})\) such that \(a\smile b\smile c\ne 0\) in \(H^3(K;\mathbb{Q})\)?
+
+## Source or original work
+
+Trureturing Requests #1120, issue comment 7625404806, first paragraph of “Minimum degree twelve for fourteen-vertex rational triple detectors.”
+
+## Definitions and assumptions
+
+Use ordinary simplicial cohomology with rational coefficients. The dimension and homeomorphism type of \(K\) are unrestricted. Equivalently, some rational simplicial \(3\)-cycle has nonzero pairing with the triple product. The Lean target labels all fourteen vertices by \(\mathrm{Fin}\,14\). It uses three degree-one cocycles whose Alexander–Whitney product is outside the image of the degree-two coboundary.
+
+[Portal preparation and Lean input](lean/preparation/portal-publication/README.md)
+
 # Lean4Human Proof Workspace
 
 **English** · [简体中文](#简体中文)
