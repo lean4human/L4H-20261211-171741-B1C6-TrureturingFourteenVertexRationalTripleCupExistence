@@ -24,6 +24,30 @@
           "value": "判定十四个顶点是否能承载某个具有非零有理一次类三重杯积的有限单纯复形。"
         }
       },
+      "review": {
+        "boundary_cases": "IsComplex includes the empty face and every singleton, while arbitrary higher-dimensional faces are allowed, so the exact fourteen-label and unrestricted-dimension boundary conditions are retained.",
+        "correspondence": {
+          "conclusion": "The target requires that the Alexander–Whitney triple product is not the coboundary of any rational two-cochain on the represented three-simplices.",
+          "correspondence": "The existential target therefore states the same fourteen-vertex detector question after choosing labels, orientations, cocycle representatives, and the standard cochain test for a nonzero class.",
+          "definitions": "The target models complexes as finite downward-closed families of faces over Fin 14 and models oriented simplices by strictly increasing vertex lists.",
+          "hypotheses": "The target quantifies three rational cochains that are cocycles on every represented two-simplex and uses the alternating coboundary formula.",
+          "reviewer": "site-review-V2dh7wOzEkJxPa51-_XV-1qLHL7eNe9z3sNYui3q1vo",
+          "scope": "The dimension and homeomorphism type remain unrestricted, and the target permits every finite complex on the fourteen labeled vertices, as required by the source.",
+          "source_statement": "The source asks for existence of a finite abstract simplicial complex with exactly fourteen vertices and a nonzero triple product of rational degree-one classes."
+        },
+        "dependencies": "The source and later proof references distinguish this detector endpoint from the related full torus cohomology-ring problem, and the frozen Lean definitions implement the detector scope directly.",
+        "domains": "All quantified objects are finite simplicial faces on Fin 14 or rational-valued cochains on finite vertex lists, matching ordinary rational simplicial cohomology.",
+        "evidence": {
+          "audit_sha256": "643837d319a1ca562bf8bdcfa16ec8e400b666d308e7b688bd6cc833f153b03d",
+          "owner_pull_request": 1,
+          "proposal_sha256": "c104c7f82e39801685a8a309d7a946baf02d45b07689a3123d6970aeb4716c5b"
+        },
+        "nonvacuity": "The three cochains must satisfy cocycle equations on every represented triangle, and the final existential condition requires a genuine failure of being a coboundary on represented tetrahedra.",
+        "preparer": "site-publication-15674dbc4be77221bfb755f44713733c1ad9ab13",
+        "reviewer": "site-review-V2dh7wOzEkJxPa51-_XV-1qLHL7eNe9z3sNYui3q1vo",
+        "source_sha256": "d24cc75beabfd8bd8802af96f5714b248440997ea5c03db2b9beda2d9af037f8",
+        "target_digest": "1fc44b3c255567db87cf739519ed0a3c5fa0fae974a82eb60d3e1c567c3ec7c9"
+      },
       "source": {
         "authors": [
           "Trureturing contributors"
@@ -34,7 +58,7 @@
         "revision": "15674dbc4be77221bfb755f44713733c1ad9ab13",
         "sha256": "d24cc75beabfd8bd8802af96f5714b248440997ea5c03db2b9beda2d9af037f8"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "1fc44b3c255567db87cf739519ed0a3c5fa0fae974a82eb60d3e1c567c3ec7c9"
     }
   }
